@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5FF,50:101B35,100:FF00E5&height=240&section=header&text=Ryeda&fontSize=85&fontColor=ffffff&animation=fadeIn&desc=BLUE%20TEAM%20%7C%20SOC%20%7C%20CYBER%20DEFENSE&descSize=17&descAlignY=72" width="100%"/>
@@ -14,7 +13,6 @@
 </div>
 
 ---
-
 
 ## 🛡️ `> whoami --identity`
 
@@ -50,7 +48,7 @@ My learning journey also includes penetration testing and CTF activities to bett
 <img src="https://img.shields.io/badge/TEAM-BLUE%20TEAM-00F5FF?style=for-the-badge&labelColor=0D1117"/>
 <img src="https://img.shields.io/badge/ROLE-SOC%20ENTHUSIAST-FF00E5?style=for-the-badge&labelColor=0D1117"/>
 
-</div>
+<br/><br/>
 
 | Security Domain | Current Focus |
 |:---|:---|
@@ -61,6 +59,8 @@ My learning journey also includes penetration testing and CTF activities to bett
 | 🛡️ Defensive Security | Blue Team methodologies |
 | 🔬 Digital Forensics | Evidence acquisition & investigation |
 | ⚔️ Threat Intelligence | Understanding attacker techniques |
+
+</div>
 
 ---
 
@@ -98,21 +98,21 @@ My learning journey also includes penetration testing and CTF activities to bett
 ## 🧪 `> lab_environment --projects`
 
 ```bash
-┌──[SECURITY LAB]─────────────────────────────┐
-│                                             │
-│  [01] NETWORK SECURITY LAB                  │
-│       Network scanning and traffic analysis │
-│                                             │
-│  [02] WEB SECURITY LAB                      │
-│       Vulnerability assessment & pentesting │
-│                                             │
-│  [03] DIGITAL FORENSICS LAB                 │
+┌──[SECURITY LAB]──────────────────────────────┐
+│                                              │
+│  [01] NETWORK SECURITY LAB                   │
+│       Network scanning and traffic analysis  │
+│                                              │
+│  [02] WEB SECURITY LAB                       │
+│       Vulnerability assessment & pentesting  │
+│                                              │
+│  [03] DIGITAL FORENSICS LAB                  │
 │       Evidence analysis and log investigation│
-│                                             │
-│  [04] CTF RESEARCH                          │
-│       Practical cybersecurity challenges    │
-│                                             │
-└─────────────────────────────────────────────┘
+│                                              │
+│  [04] CTF RESEARCH                           │
+│       Practical cybersecurity challenges     │
+│                                              │
+└──────────────────────────────────────────────┘
 ```
 
 ---
@@ -132,9 +132,10 @@ My learning journey also includes penetration testing and CTF activities to bett
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TWinkyz-git&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&icon_color=FF00E5&include_all_commits=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWinkyz-git&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9" height="170"/>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=TWinkyz-git&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&icon_color=FF00E5&include_all_commits=true" height="175"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWinkyz-git&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9" height="175"/>
+</p>
 
 <img src="https://streak-stats.demolab.com?user=TWinkyz-git&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
 
@@ -142,16 +143,15 @@ My learning journey also includes penetration testing and CTF activities to bett
 
 ---
 
-## 🐍 `> contributions --live`
+## 📊 `> contributions --live`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
-</picture>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TWinkyz-git&theme=tokyonight" width="100%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TWinkyz-git&bg_color=0D1117&color=00F5FF&line=FF00E5&point=ffffff&area=true&hide_border=true" width="100%"/>
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/00F5FF/TWinkyz-git" width="95%" alt="GitHub Contribution Chart"/>
 
 </div>
 
