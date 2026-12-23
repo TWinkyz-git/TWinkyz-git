@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5FF,50:101B35,100:FF00E5&height=240&section=header&text=RAIHAN&fontSize=85&fontColor=ffffff&animation=fadeIn&desc=BLUE%20TEAM%20%7C%20SOC%20%7C%20CYBER%20DEFENSE&descSize=17&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5FF,50:101B35,100:FF00E5&height=240&section=header&text=Ryeda&fontSize=85&fontColor=ffffff&animation=fadeIn&desc=BLUE%20TEAM%20%7C%20SOC%20%7C%20CYBER%20DEFENSE&descSize=17&descAlignY=72" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=%3E+Security+Operations+Center...;%3E+Monitoring+Threats+%26+Analyzing+Logs;%3E+Blue+Team+%7C+Defensive+Security;%3E+Detect.+Analyze.+Respond.+Defend." />
 
@@ -15,20 +15,24 @@
 
 ---
 
-## 🛡️ `> whoami --profile`
+
+## 🛡️ `> whoami --identity`
 
 ```yaml
-name        : Muhammad Raihan Dwi Handika
-role        : Cyber Security Student
-education   : D4 Rekayasa Keamanan Siber
-campus      : Politeknik Negeri Cilacap
+operator    : VANTA
+designation : BLUE TEAM
+division    : SECURITY OPERATIONS
+specialty   : Threat Detection & Analysis
 
-team        : BLUE TEAM
-specialty   : Security Operations & Defense
-focus       : SOC | Threat Detection | Incident Response
+interests:
+  - Security Monitoring
+  - Log Analysis
+  - Incident Response
+  - Digital Forensics
+  - Network Defense
 
-objective   : Understanding threats and defending systems.
-status      : Always Learning & Improving
+mission     : Detect. Analyze. Respond. Defend.
+status      : ONLINE
 ```
 
 I'm a Cybersecurity Engineering student with a strong interest in **Blue Team operations and Security Operations Center (SOC)**.
