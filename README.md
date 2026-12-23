@@ -19,7 +19,7 @@
 ## 🛡️ `> whoami --identity`
 
 ```yaml
-operator    : VANTA
+operator    : Ryeda
 designation : BLUE TEAM
 division    : SECURITY OPERATIONS
 specialty   : Threat Detection & Analysis
