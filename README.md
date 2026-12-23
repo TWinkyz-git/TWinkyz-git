@@ -172,8 +172,6 @@ My learning journey also includes penetration testing and CTF activities to bett
 [ SOC SESSION ACTIVE ]
 ```
 
-Tinggal copy-paste gantiin bagian itu, lalu klik **Commit changes**.
-
 DETECT  >  ANALYZE  >  RESPOND  >  DEFEND
 
 The mission is not just finding vulnerabilities,
