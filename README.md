@@ -1,93 +1,171 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0A0A09,45:121211,100:232321&text=YOUR_USERNAME&fontColor=E8E6DF&fontSize=54&fontAlignY=45&desc=CYBERSECURITY%20%2F%20CTF%20%2F%20AUTOMATION&descAlignY=68&descSize=13&stroke=C6FF3D&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5FF,50:101B35,100:FF00E5&height=240&section=header&text=RAIHAN&fontSize=85&fontColor=ffffff&animation=fadeIn&desc=BLUE%20TEAM%20%7C%20SOC%20%7C%20CYBER%20DEFENSE&descSize=17&descAlignY=72" width="100%"/>
 
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│  SYSTEM STATUS  : ONLINE                         LOCATION : INDONESIA │
-│  USER           : CYBERSECURITY STUDENT          ACCESS   : LEARNING  │
-│  CURRENT FOCUS  : SECURITY • FORENSICS • CTF     MODE     : BUILDING │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=%3E+Security+Operations+Center...;%3E+Monitoring+Threats+%26+Analyzing+Logs;%3E+Blue+Team+%7C+Defensive+Security;%3E+Detect.+Analyze.+Respond.+Defend." />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=C6FF3D&center=true&vCenter=true&width=650&lines=Exploring+systems.+Finding+weaknesses.;Learning+offensive+%26+defensive+security.;Turning+curiosity+into+hands-on+projects.)](https://git.io/typing-svg)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5FF)](https://www.linkedin.com/in/raihandwihan/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF)](https://github.com/TWinkyz-git)
+[![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5)](mailto:raihandwihan@gmail.com)
 
 </div>
 
 ---
 
-### `whoami`
+## 🛡️ `> whoami --profile`
+
+```yaml
+name        : Muhammad Raihan Dwi Handika
+role        : Cyber Security Student
+education   : D4 Rekayasa Keamanan Siber
+campus      : Politeknik Negeri Cilacap
+
+team        : BLUE TEAM
+specialty   : Security Operations & Defense
+focus       : SOC | Threat Detection | Incident Response
+
+objective   : Understanding threats and defending systems.
+status      : Always Learning & Improving
+```
+
+I'm a Cybersecurity Engineering student with a strong interest in **Blue Team operations and Security Operations Center (SOC)**.
+
+I focus on understanding security events, analyzing system and network logs, identifying suspicious activities, and learning how to detect and respond to potential security incidents.
+
+My learning journey also includes penetration testing and CTF activities to better understand attacker techniques and improve defensive capabilities.
+
+---
+
+## 🔵 `> soc_dashboard --status`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/TEAM-BLUE%20TEAM-00F5FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/ROLE-SOC%20ENTHUSIAST-FF00E5?style=for-the-badge&labelColor=0D1117"/>
+
+</div>
+
+| Security Domain | Current Focus |
+|:---|:---|
+| 🔍 Threat Detection | Identifying suspicious activities |
+| 📊 Log Analysis | Windows Event Logs & Linux Logs |
+| 🚨 Incident Response | Incident investigation fundamentals |
+| 🌐 Network Security | Network traffic analysis |
+| 🛡️ Defensive Security | Blue Team methodologies |
+| 🔬 Digital Forensics | Evidence acquisition & investigation |
+| ⚔️ Threat Intelligence | Understanding attacker techniques |
+
+---
+
+## 🛰️ `> arsenal --list`
+
+<div align="center">
+
+**SECURITY & NETWORK MONITORING**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00F5FF)
+![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=windowsterminal&logoColor=00F5FF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=00F5FF)
+![Metasploit](https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00F5FF)
+
+**OPERATING SYSTEMS & INFRASTRUCTURE**
+
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FF00E5)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=FF00E5)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0D1117?style=for-the-badge&logo=ubuntu&logoColor=FF00E5)
+![Windows](https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=windows&logoColor=FF00E5)
+![Cisco](https://img.shields.io/badge/Cisco-0D1117?style=for-the-badge&logo=cisco&logoColor=FF00E5)
+![MikroTik](https://img.shields.io/badge/MikroTik-0D1117?style=for-the-badge&logo=mikrotik&logoColor=FF00E5)
+
+**PROGRAMMING & DATABASE**
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39FF14)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=39FF14)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=39FF14)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=39FF14)
+
+</div>
+
+---
+
+## 🧪 `> lab_environment --projects`
 
 ```bash
-$ whoami
-cybersecurity_student
-
-$ cat about.txt
-I'm a Cybersecurity Engineering student interested in understanding
-how systems work, how they fail, and how to make them more secure.
-
-I learn by building labs, investigating evidence, solving CTF challenges,
-and documenting what I discover.
+┌──[SECURITY LAB]─────────────────────────────┐
+│                                             │
+│  [01] NETWORK SECURITY LAB                  │
+│       Network scanning and traffic analysis │
+│                                             │
+│  [02] WEB SECURITY LAB                      │
+│       Vulnerability assessment & pentesting │
+│                                             │
+│  [03] DIGITAL FORENSICS LAB                 │
+│       Evidence analysis and log investigation│
+│                                             │
+│  [04] CTF RESEARCH                          │
+│       Practical cybersecurity challenges    │
+│                                             │
+└─────────────────────────────────────────────┘
 ```
 
-### `mission.log`
+---
 
-- `01` — Web and application security, penetration testing, and vulnerability analysis
-- `02` — Digital forensics, log analysis, and incident investigation
-- `03` — Networking, Linux, servers, and security infrastructure
-- `04` — CTF challenges, scripting, and practical security labs
-- `05` — Exploring automation, machine learning, and security architecture
+## 🏆 `> cat achievements.log`
 
-### `toolkit`
+```diff
++ Bug Bounty Sevima SSC 2026
++ CTF Recursion 2.0
++ CCNA: Introduction to Networks
++ Introduction to Cybersecurity
+```
+
+---
+
+## 📡 `> system_activity --monitor`
 
 <div align="center">
 
-![Linux](https://img.shields.io/badge/Linux-121211?style=for-the-badge&logo=linux&logoColor=C6FF3D)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-121211?style=for-the-badge&logo=kalilinux&logoColor=C6FF3D)
-![Python](https://img.shields.io/badge/Python-121211?style=for-the-badge&logo=python&logoColor=C6FF3D)
-![Git](https://img.shields.io/badge/Git-121211?style=for-the-badge&logo=git&logoColor=C6FF3D)
-![Bash](https://img.shields.io/badge/Bash-121211?style=for-the-badge&logo=gnubash&logoColor=C6FF3D)
-![Wireshark](https://img.shields.io/badge/Wireshark-121211?style=for-the-badge&logo=wireshark&logoColor=C6FF3D)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-121211?style=for-the-badge&logo=portswigger&logoColor=C6FF3D)
+<img src="https://github-readme-stats.vercel.app/api?username=TWinkyz-git&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&icon_color=FF00E5&include_all_commits=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWinkyz-git&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9" height="170"/>
+
+<img src="https://streak-stats.demolab.com?user=TWinkyz-git&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
 
 </div>
 
-### `activity_monitor`
+---
+
+## 🐍 `> contributions --live`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0A0A09&title_color=C6FF3D&text_color=E8E6DF&icon_color=C6FF3D&include_all_commits=true" height="165" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
+</picture>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0A0A09&title_color=C6FF3D&text_color=E8E6DF" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0A0A09&ring=C6FF3D&fire=C6FF3D&currStreakLabel=E8E6DF&sideLabels=8A887F&dates=8A887F&currStreakNum=E8E6DF&sideNums=E8E6DF" width="70%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0A0A09&color=E8E6DF&line=C6FF3D&point=C6FF3D&area=true&area_color=232321&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TWinkyz-git&bg_color=0D1117&color=00F5FF&line=FF00E5&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
 
-### `contribution_protocol`
+---
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
-### `connect`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-121211?style=for-the-badge&logo=github&logoColor=C6FF3D)](https://github.com/YOUR_USERNAME)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-121211?style=for-the-badge&logo=linkedin&logoColor=C6FF3D)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-
-[![Email](https://img.shields.io/badge/Email-121211?style=for-the-badge&logo=gmail&logoColor=C6FF3D)](mailto:YOUR_EMAIL@example.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,100:00F5FF&height=120&section=footer"/>
 
 ```text
-[ SESSION ACTIVE ]
-Keep learning. Keep testing. Keep building.
+[ SOC SESSION ACTIVE ]
+
+DETECT  >  ANALYZE  >  RESPOND  >  DEFEND
+
+The mission is not just finding vulnerabilities,
+but understanding threats and protecting systems.
 ```
+
+**STAY VIGILANT. STAY SECURE.**
 
 </div>
