@@ -170,7 +170,6 @@ My learning journey also includes penetration testing and CTF activities to bett
 
 ```text
 [ SOC SESSION ACTIVE ]
-```
 
 DETECT  >  ANALYZE  >  RESPOND  >  DEFEND
 
