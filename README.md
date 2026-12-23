@@ -147,6 +147,13 @@ My learning journey also includes penetration testing and CTF activities to bett
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/TWinkyz-git/TWinkyz-git/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
+</picture>
+
+<br/><br/>
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TWinkyz-git&theme=tokyonight" width="100%"/>
 
 <br/><br/>
@@ -163,6 +170,9 @@ My learning journey also includes penetration testing and CTF activities to bett
 
 ```text
 [ SOC SESSION ACTIVE ]
+```
+
+Tinggal copy-paste gantiin bagian itu, lalu klik **Commit changes**.
 
 DETECT  >  ANALYZE  >  RESPOND  >  DEFEND
 
